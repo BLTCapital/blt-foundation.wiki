@@ -1,0 +1,111 @@
+# 🪙 **Welcome to the BLT Foundation Wiki!**
+
+> **BLT (BitDATA Loyalty Token)** is a decentralized loyalty and value circulation protocol built on **Solana**, powering the **BitDATA PayFi ecosystem** — a next-generation financial infrastructure bridging traditional payments with blockchain innovation.
+
+---
+
+## 🌍 **Our Mission**
+
+To redefine how value flows across borders.
+BLT connects **off-chain financial systems** (bank accounts, cards, fiat payments) with **on-chain programmable assets**,
+creating a new era of **PayFi** — *Payment + DeFi.*
+
+> **Vision:** Make money **programmable, portable, and spendable.**
+
+---
+
+## 🏛️ **Foundation Overview**
+
+The **BLT Foundation** oversees governance, compliance, and sustainable development of the BLT ecosystem.
+We collaborate with **BitDATA Labs** and **global node partners** to ensure a balanced growth between innovation and regulation.
+
+| Role               | Function                                                                 |
+| ------------------ | ------------------------------------------------------------------------ |
+| **BLT Foundation** | Governance, transparency, and ecosystem development                      |
+| **BitDATA Labs**   | Core technology & smart contract development                             |
+| **Node Partners**  | Ecosystem contributors, liquidity providers, and governance participants |
+
+---
+
+## ⚙️ **Ecosystem Architecture**
+
+BLT operates on a **three-layer architecture** ensuring scalability, compliance, and interoperability:
+
+| Layer                | Description                                                              |
+| -------------------- | ------------------------------------------------------------------------ |
+| **Settlement Layer** | Multi-currency fiat and stablecoin clearing on Solana                    |
+| **Pay Layer**        | Nexus Card, virtual accounts, cross-border payroll, and SaaS integration |
+| **Value Layer**      | BLT token governance, mining mechanisms, and DAO operations              |
+
+> **Cycle:** Real-world transaction → Platform revenue → Buyback & Burn → BLT value growth.
+
+---
+
+## 💎 **Core Components**
+
+### **1️⃣ BLT Token**
+
+* Represents loyalty, value flow, and governance rights.
+* Supports **deflationary burn** + **buyback** mechanisms for long-term sustainability.
+* DAO-managed parameters ensure community-driven evolution.
+
+### **2️⃣ vMiner (Virtual Mining Engine)**
+
+* Allows users to participate in **compute-based mining** (no hardware required).
+* Mining output dynamically adjusts with market and network parameters.
+* Two participation modes:
+
+  * **BLT + USDT hybrid model**
+  * **Full USDT model**
+
+### **3️⃣ Spend-to-Mine**
+
+* Users earn BLT rewards through **real spending** (e.g., with Nexus Card).
+* Promotes real-world utility and transaction-driven tokenomics.
+
+### **4️⃣ DAO Governance**
+
+* Decentralized governance structure under the BLT Foundation.
+* Node partners and BLT holders can propose and vote on upgrades, parameters, and new integrations.
+
+---
+
+## 🧠 **Technical Overview**
+
+* Built using **Solana + Anchor Framework** for security and composability.
+* Compatible with **SPL Token Standard**.
+* Each core module (vMiner, Spend-to-Mine, DAO) is deployed as an **independent Solana program**, interacting through shared configuration accounts.
+* **Smart contract repository:** [github.com/blt-foundation/blt-solana](https://github.com/blt-foundation/blt-solana)
+
+---
+
+## 🛡️ **Security & Compliance**
+
+BLT Foundation adheres to international regulatory frameworks:
+
+* **FATF Travel Rule**
+* **KYC / AML** aligned with major jurisdictions (US, EU, Singapore, Hong Kong)
+* Regular **smart contract audits**
+* Transparent release of **program IDs** and **tokenomics updates**
+
+> Compliance is not a limitation — it’s the foundation for sustainable growth.
+
+---
+
+## 🤝 **Join the Ecosystem**
+
+* 🌐 **Website:** [https://www.bitdataexchange.co/blt](https://www.bitdataexchange.co/blt)
+* 💬 **Community:** Telegram / Discord / X (Twitter)
+* 📘 **Developers:** [GitHub Repository](https://github.com/blt-foundation/blt-solana)
+* 🧭 **Whitepaper:** BitDATA BLT v3.5
+* 📊 **Explorer:** Solana Mainnet / Devnet Program IDs
+
+> Whether you are a **developer**, **investor**, or **institutional partner**,
+> BLT provides the infrastructure to connect your business to the global digital economy.
+
+---
+
+## 🌟 **Tagline**
+
+> **BLT — Bridging Finance and Blockchain.**
+> Building the world’s first *compliant, scalable, and programmable* PayFi ecosystem.
